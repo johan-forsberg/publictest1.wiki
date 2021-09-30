@@ -10,5 +10,6 @@ Mqtt is a system for sharing data between applications with many to many communi
 
 [What shall we put here?](what)
 
+[Discussions](https://github.com/johan-forsberg/publictest1/discussions)
 
 ***
